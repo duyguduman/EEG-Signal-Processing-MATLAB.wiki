@@ -8,7 +8,7 @@ The aim is to connect signal-processing concepts with practical code, with an em
 
 | Tutorial | Topic | Status |
 | --- | --- | --- |
-| [00 — Synthetic EEG Generation](Tutorial-00) | Building a controlled multichannel EEG simulation | Available |
+| [00 — Synthetic EEG Data Generation](Tutorial-00) | Building a controlled multichannel EEG simulation | Available |
 | [01 — EEG Visualization](Tutorial-01) | Exploring EEG in the time and frequency domains | Available |
 | 02 — Power Spectral Density | Spectral estimation and Welch's method | Planned |
 | 03 — Scalp Topographic Mapping | Visualizing spatial distributions across electrodes | Planned |
